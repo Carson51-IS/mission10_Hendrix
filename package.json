@@ -1,0 +1,13 @@
+{
+  "name": "bowling-league-mission10",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix bowling-react",
+    "go": "npm install && npm run start",
+    "prestart": "taskkill /IM BowlingLeagueAPI.exe /F 2>nul || exit 0",
+    "start": "concurrently \"dotnet run --project BowlingLeagueAPI\" \"npm run dev --prefix bowling-react\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
